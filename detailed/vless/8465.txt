@@ -1,1 +1,3 @@
-vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?path=%2Fws&security=tls&sni=packs.plumstatic.com&type=ws#RU 🇷🇺 | @Raydikalx | 06B09D
+vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?&security=tls&fp=android&sni=packs.plumstatic.com&type=ws&headerType=none&path=%2Fws#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%AC
+vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?security=tls&type=ws&path=%2Fws&sni=packs.plumstatic.com&fp=ios#RU 🇷🇺 | @Raydikalx | 06B09D
+vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?security=tls&type=ws&path=%2Fws&sni=packs.plumstatic.com&fp=chrome#hamedp71%3A%3A%F0%9F%87%A7%F0%9F%87%AC
