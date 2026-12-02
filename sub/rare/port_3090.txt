@@ -1,3 +1,3 @@
-vless://97a70fd1-6a78-4671-a0e2-736f7f82e6bf@213.182.201.136:3090?security=none&serviceName=vless&type=grpc#ES 🇪🇸 | @Raydikalx | 695F81
-vless://83182e55-2298-405d-b4f8-797e47b50174@213.182.201.57:3090?encryption=none&security=none&type=grpc&serviceName=vless&mode=multi#🇪🇸235046 | ⚡️Telegram = t.me/SOSkeyNET
 vless://83182e55-2298-405d-b4f8-797e47b50174@213.182.201.57:3090?encryption=none&security=none&type=grpc&serviceName=vless&mode=multi#@VPsave
+vless://83182e55-2298-405d-b4f8-797e47b50174@213.182.201.57:3090?mode=multi&security=&encryption=none&type=grpc&serviceName=vless#@ConfigV2RayNG
+vless://83182e55-2298-405d-b4f8-797e47b50174@213.182.201.57:3090?mode=multi&security=&encryption=none&type=grpc&serviceName=vless#@V2rayNPVTConfig

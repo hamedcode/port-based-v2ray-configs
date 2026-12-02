@@ -1,2 +1,4 @@
+vless://2346c67d-698a-1830-8cc4-8b1aa4beefc9@111.235.151.23:1820?security=&encryption=none&headerType=none&type=tcp#🇩🇪@FreakConfig
 vless://2346c67d-698a-1830-8cc4-8b1aa4beefc9@111.235.151.23:1820?encryption=none&security=none&type=tcp#🐉2@oneclickvpnkeys
-vless://2346c67d-698a-1830-8cc4-8b1aa4beefc9@111.235.151.23:1820?security=none&encryption=none&headerType=none&type=tcp#🇩🇪@FreakConfig
+vless://2346c67d-698a-1830-8cc4-8b1aa4beefc9@111.235.151.23:1820?security=&encryption=none&headerType=none&type=tcp#@V2ray_confiig
+vless://2346c67d-698a-1830-8cc4-8b1aa4beefc9@111.235.151.23:1820?security=&encryption=none&headerType=none&type=tcp#kurdconfig
