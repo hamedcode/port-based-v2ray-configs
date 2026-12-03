@@ -1,3 +1,0 @@
-vless://83182e55-2298-405d-b4f8-797e47b50174@213.182.201.57:3090?encryption=none&security=none&type=grpc&serviceName=vless&mode=multi#@VPsave
-vless://83182e55-2298-405d-b4f8-797e47b50174@213.182.201.57:3090?mode=multi&security=&encryption=none&type=grpc&serviceName=vless#@ConfigV2RayNG
-vless://83182e55-2298-405d-b4f8-797e47b50174@213.182.201.57:3090?mode=multi&security=&encryption=none&type=grpc&serviceName=vless#@V2rayNPVTConfig
