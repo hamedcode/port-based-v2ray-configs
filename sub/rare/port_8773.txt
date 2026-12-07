@@ -1,2 +1,4 @@
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&sni=t21.emnode.top&allowInsecure=1#DE 🇩🇪 | @Raydikalx | 7E64E9
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:8773?type=tcp&security=tls&fp=chrome&sni=t21.emnode.top#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&sni=t21.emnode.top&allowInsecure=1#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=firefox&sni=t21.emnode.top#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=chrome&sni=t21.emnode.top#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
