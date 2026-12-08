@@ -1,5 +1,3 @@
-vless://f560ffe1-8f05-430a-92d9-fc0ce7644691@spain.smartpump.ir:2080?path=/&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=irss.smartpump.ir#تلگرام MTMVPN-20
-vless://4bf21c3c-b27c-457c-8dd3-41b32b13b011@56.228.1.76:2080?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0#@meliproxyy
-vless://4bf21c3c-b27c-457c-8dd3-41b32b13b011@56.228.1.76:2080?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0#MTMVPN-211
-vless://4bf21c3c-b27c-457c-8dd3-41b32b13b011@56.228.1.76:2080?encryption=none&security=tls&fp=chrome&alpn=h2,http/1.1&type=tcp&headerType=none#Channel : @Daily_Configs
+vless://f560ffe1-8f05-430a-92d9-fc0ce7644691@spain.smartpump.ir:2080?path=/&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=irss.smartpump.ir#ШӘЩ„ЪҜШұШ§Щ… MTMVPN-20
 vless://4bf21c3c-b27c-457c-8dd3-41b32b13b011@56.228.1.76:2080?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0#@V2ray_confiig
+vless://4bf21c3c-b27c-457c-8dd3-41b32b13b011@56.228.1.76:2080?encryption=none&security=tls&fp=chrome&alpn=h2,http/1.1&type=tcp&headerType=none#Channel : @Daily_Configs
