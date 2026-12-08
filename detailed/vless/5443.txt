@@ -1,1 +1,2 @@
-vless://ce43f090-5f37-4fce-a14b-aa2652514d6e@201.10.91.113:5443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=google.ru&fp=firefox&pbk=RMd-DSrkD_v6hvV_3z01SFLFtfMjPbtqlrpKlaEK6lQ&type=tcp&headerType=none#qol_123
+vless://d5b9b669-40f8-4cbb-9920-073e63301391@base.shelter-vpn.site:5443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=base.shelter-vpn.site&fp=firefox&pbk=no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE&sid=6fd3615f858c3e4c&type=tcp&headerType=none#q_018
+vless://d5b9b669-40f8-4cbb-9920-073e63301391@84.38.177.178:5443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=base.shelter-vpn.site&fp=firefox&pbk=no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE&sid=6fd3615f858c3e4c&type=tcp&headerType=none#q_078
