@@ -1,2 +1,1 @@
-vless://5df000b6-0279-47e6-8210-2716232884a6@mooz.arman-a.ir:35454?encryption=none&security=tls&sni=vip.skplshop.ir&fp=chrome&alpn=h3,h2,http/1.1&insecure=0&allowInsecure=0&type=ws&path=/#@V2rayNPVTConfig
 vless://5df000b6-0279-47e6-8210-2716232884a6@mooz.arman-a.ir:35454?path=/&security=tls&alpn=h3,h2,http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=vip.skplshop.ir#@vmesskhodam
