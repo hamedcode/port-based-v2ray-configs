@@ -1,2 +1,6 @@
+vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?security=tls&sni=multilocation.voskvpn.ru&alpn=h2&fp=chrome&type=grpc&serviceName=vosk-grpc#@VPsave
 vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?encryption=none&type=grpc&serviceName=vosk-grpc&security=tls&alpn=h2&fp=firefox&sni=multilocation.voskvpn.ru#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
-vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?security=tls&sni=multilocation.voskvpn.ru&alpn=h2&fp=firefox&type=grpc&serviceName=vosk-grpc#RU 🇷🇺 | @Raydikalx | B3D47C
+vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=vosk-grpc&allowInsecure=0&sni=multilocation.voskvpn.ru#@ConfigV2RayNG
+vless://92af69e0-1739-4149-a175-727276186064@82.26.79.192:20115?mode=gun&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=vosk-grpc&allowInsecure=0&sni=multilocation.voskvpn.ru#🇬🇧GB-🚀@VPNine1
+vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=vosk-grpc&allowInsecure=0&sni=multilocation.voskvpn.ru#@ConfigV2RayNG
+vless://92af69e0-1739-4149-a175-727276186064@82.26.79.192:20115?mode=gun&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=vosk-grpc&allowInsecure=0&sni=multilocation.voskvpn.ru#🇯🇵242379 | ⚡️Telegram = t.me/SOSkeyNET
