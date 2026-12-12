@@ -1,0 +1,2 @@
+vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?encryption=none&type=grpc&serviceName=vosk-grpc&security=tls&alpn=h2&fp=firefox&sni=multilocation.voskvpn.ru#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
+vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?security=tls&sni=multilocation.voskvpn.ru&alpn=h2&fp=firefox&type=grpc&serviceName=vosk-grpc#RU 🇷🇺 | @Raydikalx | B3D47C
