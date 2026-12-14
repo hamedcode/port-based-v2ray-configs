@@ -1,0 +1,3 @@
+vless://7b9f3f2c-21d7-4010-b219-e1faebc2aa67@193.160.208.79:25566?encryption=none&flow=xtls-rprx-vision&security=reality&sni=kookas.fi&fp=firefox&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&sid=43dcff53849b81e6&type=tcp&headerType=none#a_0760
+vless://ab1cd3b1-db08-4088-9a1a-c4de97a62789@72.56.243.30:25566?encryption=none&flow=xtls-rprx-vision&fp=&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&security=reality&sid=43dcff53849b81e6&sni=kookas.fi&type=tcp#RU 🇷🇺 | @Raydikalx | 1F5CA5
+vless://ab1cd3b1-db08-4088-9a1a-c4de97a62789@72.56.243.30:25566?flow=xtls-rprx-vision&fp=chrome&host=kookas.fi&path=%2F&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&security=reality&sid=43dcff53849b81e6&sni=kookas.fi&type=tcp#RU 🇷🇺 | @Raydikalx | CA103A
