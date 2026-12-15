@@ -1,1 +1,0 @@
-vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=vosk-grpc&allowInsecure=0&sni=multilocation.voskvpn.ru#@ConfigV2RayNG
