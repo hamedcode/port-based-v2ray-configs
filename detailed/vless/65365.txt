@@ -1,1 +1,2 @@
-vless://06971415-918a-4849-b164-459fcd62d3ec@104.105.95.195:65365?flow=xtls-rprx-vision&fp=firefox&pbk=U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU&security=reality&sid=1f2519bb96e5589c&sni=www.cloudflare.com&type=tcp#IT 🇮🇹 | @Raydikalx | 8E0C40
+vless://06971415-918a-4849-b164-459fcd62d3ec@104.105.95.195:65365?security=reality&type=tcp&sni=www.cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=1f2519bb96e5589c&pbk=U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU#IT 🇮🇹 | @Raydikalx | 8E0C40
+vless://06971415-918a-4849-b164-459fcd62d3ec@104.105.95.195:65365?flow=xtls-rprx-vision&fp=chrome&pbk=U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU&security=reality&sid=1f2519bb96e5589c&sni=www.cloudflare.com&type=tcp#@fastkanfig
