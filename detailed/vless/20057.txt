@@ -1,0 +1,2 @@
+vless://c597ad5d-e376-4681-9d5e-8210cdd0f59e@82.41.50.104:20057?type=tcp&security=reality&sni=aws.amazon.com&fp=chrome&pbk=iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4&sid=46e3b75cd192562a#hamedp71%3A%3A%F0%9F%87%AF%F0%9F%87%B5
+vless://c597ad5d-e376-4681-9d5e-8210cdd0f59e@82.41.50.104:20057?encryption=none&fp=&pbk=iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4&security=reality&sid=46e3b75cd192562a&sni=aws.amazon.com&type=tcp#hamedp71%3A%3A%F0%9F%87%AF%F0%9F%87%B5
