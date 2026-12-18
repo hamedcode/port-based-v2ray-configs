@@ -1,0 +1,2 @@
+vless://8fa24e05-b703-4c42-b521-b7bddbacd476@139.100.213.138:14443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=139.100.213.138&fp=chrome&security=reality&pbk=A7jp09RzW0qdxfqH-lZmibA6WZRseImQ8tqwuRix2B4&sid=e2d87e9815c5a3cf#🇷🇺18 @exclavevpn
+vless://8fa24e05-b703-4c42-b521-b7bddbacd476@139.100.213.138:14443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=139.100.213.138&fp=edge&pbk=A7jp09RzW0qdxfqH-lZmibA6WZRseImQ8tqwuRix2B4&sid=e2d87e9815c5a3cf&type=tcp&headerType=none#qoli_027
