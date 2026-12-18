@@ -6,15 +6,65 @@ mode: rule
 log-level: info
 proxies:
 - name: cfg-001
-  type: ss
-  server: 82.38.31.210
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  type: vless
+  server: 167.82.66.30
+  port: 443
+  uuid: 0315ec31-b79d-4142-8e9b-d31471152e56
+  tls: true
+  network: xhttp
   udp: true
+  servername: cdn.akamai.steamstatic.com
+  client-fingerprint: chrome
 - name: cfg-002
   type: vmess
-  server: 64.204.147.60
+  server: 45.43.206.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  udp: true
+- name: cfg-003
+  type: vmess
+  server: 38.110.1.246
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: cfg-004
+  type: ss
+  server: 198.244.201.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: cfg-005
+  type: vless
+  server: rail-data.top
+  port: 443
+  uuid: 5874ceeb-5b7c-417a-a233-9873b98866b4
+  tls: true
+  network: tcp
+  udp: true
+  servername: rail-data.top
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
+- name: cfg-006
+  type: ss
+  server: 38.83.114.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: cfg-007
+  type: vmess
+  server: 87.82.61.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -23,84 +73,178 @@ proxies:
   network: tcp
   udp: true
   servername: xmfhlpy.com
-- name: cfg-003
+- name: cfg-008
   type: vless
-  server: sos.zompen.ir
-  port: 2087
-  uuid: 3c100886-f0c3-49da-9b0d-626201511d35
-  tls: false
+  server: 90.98.1.104
+  port: 443
+  uuid: 0315ec31-b79d-4142-8e9b-d31471152e56
+  tls: true
   network: xhttp
   udp: true
-- name: cfg-004
-  type: vmess
-  server: 172.64.144.100
+  servername: office.net
+  client-fingerprint: chrome
+- name: cfg-009
+  type: vless
+  server: 217.217.212.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  network: tcp
+  udp: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: cfg-010
+  type: vless
+  server: a67a39g.us12.safetunn.shop
   port: 443
-  uuid: 6e9217de-ad7e-4a67-bd17-a6dca951733b
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  network: grpc
+  udp: true
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  grpc-opts:
+    grpc-service-name: 27275890f08a
+- name: cfg-011
+  type: vmess
+  server: support.zoom.us
+  port: 8080
+  uuid: 44e57485-eccc-46ef-808f-cd17ac810018
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: node4.rtxconfigz.com
+- name: cfg-012
+  type: ss
+  server: 202.50.253.27
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: cfg-013
+  type: vmess
+  server: 172.67.190.164
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   alterId: 0
   cipher: auto
   tls: true
   network: ws
   udp: true
   ws-opts:
-    path: /
+    path: /hls/cctv5phd.m3u8
     headers:
-      Host: lg3.zhujicn2.com
-- name: cfg-005
+      Host: 172.67.190.164
+  servername: guanwang.awsno.com
+- name: cfg-014
   type: ss
-  server: 193.29.139.198
+  server: 167.88.62.62
   port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: aes-256-gcm
+  password: KixLvKzwjekG00rm
   udp: true
-- name: cfg-006
+- name: cfg-015
+  type: ss
+  server: 51.79.85.185
+  port: 8118
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
+  udp: true
+- name: cfg-016
   type: vless
-  server: discord.gg
+  server: 72.57.78.170
   port: 443
-  uuid: a75cb418-c1d6-476a-9464-ad1bd5181e3c
+  uuid: 30371d35-af2a-4ed4-a7c7-d45a03a37a4d
   tls: true
-  network: ws
+  network: xhttp
   udp: true
-  servername: de.vpncustomize.Website
-  client-fingerprint: chrome
+  servername: www.samsung.com
+  reality-opts:
+    public-key: AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y
+    short-id: fced7dc1d1f38b1e
+- name: cfg-017
+  type: ss
+  server: 82.38.31.46
+  port: 8080
+  cipher: chacha20-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: cfg-018
+  type: ss
+  server: 8.216.9.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: cfg-019
+  type: vless
+  server: lit6.litiran.ir
+  port: 2053
+  uuid: f1632cd2-3dd7-41c3-9755-6fea5f85a8db
+  tls: true
+  network: xhttp
+  udp: true
+  servername: image-us.vipfast6.shop
+- name: cfg-020
+  type: trojan
+  server: 172.64.148.248
+  port: 8443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  udp: true
+  sni: tjsp.hhxaf.cc.cd
+  network: ws
   ws-opts:
     path: /
     headers:
-      Host: e.vpncustomize.Website
-- name: cfg-007
-  type: ss
-  server: 193.29.139.212
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: QCXDxuDlTTMD7jtgHUjIoj
+      Host: 172.64.148.248
+- name: cfg-021
+  type: vmess
+  server: 186.190.215.237
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
   udp: true
-- name: cfg-008
-  type: ss
-  server: 161.123.241.15
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: cfg-009
+- name: cfg-022
   type: vless
-  server: ov-germany1.09vpn.com
+  server: dc56f0g.pl6.hopnode.icu
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  tls: true
+  network: grpc
+  udp: true
+  servername: dc56f0g.pl6.hopnode.icu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
+    short-id: 943707aa6d8f9300
+  grpc-opts:
+    grpc-service-name: f285e2f0f29d
+- name: cfg-023
+  type: vless
+  server: sc-thenetherlands1.09vpn.com
   port: 80
-  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
   tls: false
   network: ws
   udp: true
-  servername: ov-germany1.09vpn.com
+  servername: sc-thenetherlands1.09vpn.com
   ws-opts:
     path: /vless/
     headers:
-      Host: ov-germany1.09vpn.com
-- name: cfg-010
-  type: ss
-  server: 82.38.31.180
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: cfg-011
+      Host: sc-thenetherlands1.09vpn.com
+- name: cfg-024
   type: vless
   server: 149.88.106.72
   port: 52014
@@ -113,324 +257,65 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: cfg-012
-  type: vless
-  server: 23.175.24.78
-  port: 443
-  uuid: a725456f-d38d-40f7-933b-eb477a25731e
-  tls: true
-  network: tcp
-  udp: true
-  servername: www.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
-    short-id: 24a3286fe092a0c5
-- name: cfg-013
-  type: ss
-  server: 178.93.212.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: cfg-014
-  type: vless
-  server: zeus-2.yaghoote-sorkh.ir
-  port: 5511
-  uuid: 596604ed-d207-4fa6-be66-3a5100c69fb1
-  tls: true
-  network: tcp
-  udp: true
-  servername: www.hetzner.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: lQbgwNDYw6Zbjdim0JtXUarzb-3GSjDvtX6FJYZD9Qo
-    short-id: 65e2b88e9a71f2e9
-- name: cfg-015
-  type: vmess
-  server: 185.222.203.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  udp: true
-  servername: xmfhlpy.com
-- name: cfg-016
-  type: vless
-  server: 217.216.246.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  network: tcp
-  udp: true
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: cfg-017
-  type: vless
-  server: 87.120.106.235
-  port: 443
-  uuid: b7468085-a8cf-4ec2-86f2-5f4921748c2f
-  tls: true
-  network: tcp
-  udp: true
-  servername: play.google.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-    short-id: ''
-- name: cfg-018
-  type: vmess
-  server: 162.159.251.219
-  port: 2095
-  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /hgcefomn
-    headers:
-      Host: 162.159.251.219
-- name: cfg-019
-  type: trojan
-  server: 15.204.210.176
-  port: 80
-  password: c0fde6ac-a07c-4f60-84ae-e7ed4da78a6f
-  udp: true
-  sni: telewebion.com
-- name: cfg-020
-  type: vmess
-  server: 169.197.142.68
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  udp: true
-  servername: xmfhlpy.com
-- name: cfg-021
-  type: ss
-  server: 141.98.101.178
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: cfg-022
-  type: ss
-  server: 3.250.33.119
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: cfg-023
-  type: vless
-  server: 51.158.206.96
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  tls: true
-  network: tcp
-  udp: true
-  servername: fuck.rkn
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: cfg-024
-  type: vless
-  server: buds.samesung.tr
-  port: 16400
-  uuid: 6e044ac9-c419-45e3-920b-7342c59684ed
-  tls: false
-  network: tcp
-  udp: true
 - name: cfg-025
   type: vless
-  server: 198.46.187.31
-  port: 52001
-  uuid: 408f08d0-898a-43ab-80b8-574c739ecfb1
+  server: beta.altheora.ir
+  port: 42188
+  uuid: 1be486f2-a842-46bf-ba2d-80a566858fe6
   tls: true
   network: tcp
   udp: true
-  servername: www.cloudflare.com
+  servername: aparat.com
   client-fingerprint: chrome
   reality-opts:
-    public-key: BlGA_6mnhd_yhrrlaD48mnFsp4oZaI-TCC1RNoYSuis
-    short-id: ef48b69e71f89afb
+    public-key: wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI
+    short-id: c28e2cf08428af00
 - name: cfg-026
-  type: ss
-  server: 193.151.160.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: trtn.fusetea.ir
+  port: 4545
+  uuid: d2b5e20a-302f-4abb-9075-9c9e8c25c765
+  tls: true
+  network: xhttp
   udp: true
+  servername: www.aparat.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM
+    short-id: 1d1307693a8f18f9
 - name: cfg-027
   type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: www.windowssearchtools.com
+  port: 443
+  uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970
   alterId: 0
   cipher: auto
   tls: true
-  network: raw
+  network: ws
   udp: true
-  servername: xmfhlpy.com
+  ws-opts:
+    path: /truth?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+    headers:
+      Host: www.windowssearchtools.com
 - name: cfg-028
   type: vless
-  server: 23.237.192.18
+  server: 188.114.96.9
   port: 443
-  uuid: 252f7811-d86f-4dc2-97e0-83d3172ef4b8
+  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
   tls: true
-  network: tcp
+  network: ws
   udp: true
-  servername: edge-us2.mystatic-cdn.ru
-  reality-opts:
-    public-key: NvvQrD-Febpqip-6DM7al1RrjlwMzlEJzxCjtlgcu3Y
-    short-id: b9ab7b4fadce963c
+  servername: IdB8ONMVbntuYT5t7t6cEJfw8vLrb.paGEs.DeV
+  client-fingerprint: chrome
+  ws-opts:
+    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
+    headers:
+      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
 - name: cfg-029
-  type: vmess
-  server: 104.18.190.52
-  port: 443
-  uuid: 824c58b1-65ba-4680-a609-663a000dbb92
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  ws-opts:
-    path: /wss13889
-    headers:
-      Host: 104.18.190.52
-- name: cfg-030
-  type: trojan
-  server: 150.230.249.88
-  port: 443
-  password: eeb6823c-b926-4ea2-866a-5542edd26e59
-  udp: true
-  sni: hhcm.hhxaf.cc.cd
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 150.230.249.88
-- name: cfg-031
-  type: vmess
-  server: 216.122.186.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  udp: true
-  servername: xmfhlpy.com
-- name: cfg-032
-  type: ss
-  server: 178.83.185.156
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: cfg-033
-  type: vmess
-  server: 141.101.114.100
-  port: 443
-  uuid: 4679f00e-90ce-430d-9714-6a19367ba112
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: v2ray1.zhujicn2.org
-- name: cfg-034
-  type: ss
-  server: 193.151.161.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: cfg-035
   type: vless
-  server: 67.220.95.205
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  network: tcp
-  udp: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: cfg-036
-  type: vless
-  server: 45.144.112.55
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  tls: true
-  network: tcp
-  udp: true
-  servername: yahoo.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-- name: cfg-037
-  type: ss
-  server: 168.63.59.158
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: SOCeutou0IxUxO8h
-  udp: true
-- name: cfg-038
-  type: vless
-  server: 79.127.141.110
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  network: tcp
-  udp: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: cfg-039
-  type: vless
-  server: 104.16.7.70
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  network: ws
-  udp: true
-  servername: site.check-looks.space
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: cfg-040
-  type: vmess
-  server: 80.174.120.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  udp: true
-  servername: xmfhlpy.com
-- name: cfg-041
-  type: vless
-  server: 467753211adhhd26433.panlora.ir
-  port: 3390
-  uuid: 1cb82b51-4949-4f59-93b7-d51052454c9a
+  server: 4263735de24626gem.garluma.ir
+  port: 3393
+  uuid: 845f5627-0cbb-4bd1-b1ce-f50836a18ee9
   tls: true
   network: tcp
   udp: true
@@ -439,194 +324,9 @@ proxies:
   reality-opts:
     public-key: UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE
     short-id: 9791feaccc1ca4d8
-- name: cfg-042
-  type: vmess
-  server: 172.67.178.55
-  port: 2083
-  uuid: 0145bfef-aa53-416f-90d4-8634295dab57
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  ws-opts:
-    path: /live
-    headers:
-      Host: 172.67.178.55
-  servername: www.aoopmiss.cf
-- name: cfg-043
-  type: vmess
-  server: 104.31.16.65
-  port: 443
-  uuid: 927094d3-d678-4763-8591-e240d0bcae87
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vin1.0bad.com:443/chat
-    headers:
-      Host: 104.31.16.65
-- name: cfg-044
-  type: vmess
-  server: 185.164.175.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  udp: true
-- name: cfg-045
+- name: cfg-030
   type: vless
-  server: 104.19.141.129
-  port: 443
-  uuid: ecd01b9c-8172-41a4-be72-6167fd7d932d
-  tls: true
-  network: ws
-  udp: true
-  servername: afrcloud1.c01.kr
-  ws-opts:
-    path: /139.99.124.165=443
-    headers:
-      Host: afrcloud1.c01.kr
-- name: cfg-046
-  type: vless
-  server: 104.19.250.20
-  port: 443
-  uuid: 24d49ddd-67c1-4821-b5b9-f12107366978
-  tls: true
-  network: ws
-  udp: true
-  servername: bahari.kiamobilepart.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /api
-    headers:
-      Host: bahari.kiamobilepart.com
-- name: cfg-047
-  type: vless
-  server: hajlab.ucdavis.edu
-  port: 443
-  uuid: Telegram-VPNCUSTOMIZE
-  tls: true
-  network: ws
-  udp: true
-  servername: hajlab.ucdavis.edu
-  client-fingerprint: randomized
-  ws-opts:
-    path: /@VPNCUSTOMIZE-----@VPNCUSTOMIZE-----@VPNCUSTOMIZE---@VPNCUSTOMIZE---@VPNCUSTOMIZE---@VPNCUSTOMIZE---@VPNCUSTOMIZE?ed=2560
-    headers:
-      Host: 6.fidsxss16x.ir
-- name: cfg-048
-  type: ss
-  server: 8.216.16.98
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: cfg-049
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: cfg-050
-  type: vmess
-  server: 185.128.26.70
-  port: 443
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  alterId: 64
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  ws-opts:
-    path: /path/191019072927
-    headers:
-      Host: www.96437658.xyz
-- name: cfg-051
-  type: vmess
-  server: 216.122.186.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  udp: true
-  servername: xmfhlpy.com
-- name: cfg-052
-  type: ss
-  server: 188.208.51.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: cfg-053
-  type: vless
-  server: 104.17.107.134
-  port: 8443
-  uuid: 99c3a53c-28b3-463f-89d7-63f04505eb32
-  tls: true
-  network: xhttp
-  udp: true
-  servername: www.66913.ir
-- name: cfg-054
-  type: vless
-  server: 15.204.97.195
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  tls: true
-  network: tcp
-  udp: true
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: cfg-055
-  type: vless
-  server: 199.232.78.128
-  port: 443
-  uuid: 60c60f87-cfbf-4930-9f5c-a4a3a3736f5c
-  tls: true
-  network: ws
-  udp: true
-  servername: www.speedtest.net
-  ws-opts:
-    path: /
-    headers:
-      Host: bhdldnhwdbrjdaj.global.ssl.fastly.net
-- name: cfg-056
-  type: vmess
-  server: 178.175.135.155
-  port: 443
-  uuid: 7e4219ae-8bf1-4f79-902b-4f259c64533d
-  alterId: 64
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  ws-opts:
-    path: /path/191019072927
-    headers:
-      Host: www.22860692.xyz
-- name: cfg-057
-  type: ss
-  server: 82.153.62.154
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: cfg-058
-  type: vless
-  server: 185.215.133.16
+  server: 217.217.212.43
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
@@ -637,453 +337,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: cfg-059
-  type: vmess
-  server: 136.176.200.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  udp: true
-  servername: xmfhlpy.com
-- name: cfg-060
-  type: vmess
-  server: 195.86.42.144
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  udp: true
-- name: cfg-061
-  type: vmess
-  server: 178.93.212.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  udp: true
-  servername: xmfhlpy.com
-- name: cfg-062
-  type: vless
-  server: 51.158.206.29
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  tls: true
-  network: tcp
-  udp: true
-  servername: fuck.rkn
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: cfg-063
-  type: vmess
-  server: 151.247.88.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  udp: true
-  servername: xmfhlpy.com
-- name: cfg-064
-  type: ss
-  server: 47.91.15.111
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: cfg-065
-  type: vmess
-  server: 95.177.109.37
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  udp: true
-  servername: xmfhlpy.com
-- name: cfg-066
-  type: vless
-  server: 82.152.192.30
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  network: tcp
-  udp: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: cfg-067
-  type: vless
-  server: 90.98.22.163
-  port: 443
-  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
-  tls: true
-  network: xhttp
-  udp: true
-  servername: office.net
-  client-fingerprint: chrome
-- name: cfg-068
-  type: vless
-  server: 172.66.44.97
-  port: 443
-  uuid: 4d10c997-4781-4cd9-82c3-15453523e12c
-  tls: true
-  network: ws
-  udp: true
-  servername: support.zoom.us.yxls.eu.cc
-  ws-opts:
-    path: /sg-melbi
-    headers:
-      Host: support.zoom.us.yxls.eu.cc
-- name: cfg-069
-  type: vless
-  server: 62.210.91.2
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  tls: true
-  network: tcp
-  udp: true
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: cfg-070
-  type: vless
-  server: 178.208.178.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  network: tcp
-  udp: true
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: cfg-071
-  type: vless
-  server: 151.101.129.203
-  port: 443
-  uuid: 29af39ed-f8c8-49b8-9a5f-ea24fad97a09
-  tls: true
-  network: ws
-  udp: true
-  servername: video.nordkapp-boats.no
-  client-fingerprint: firefox
-  ws-opts:
-    path: /?ed=1024
-    headers:
-      Host: fastopra.com
-- name: cfg-072
-  type: vmess
-  server: 38.128.66.241
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  udp: true
-  servername: xmfhlpy.com
-- name: cfg-073
-  type: vmess
-  server: 162.159.241.242
-  port: 2095
-  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /hgcefomn
-    headers:
-      Host: 162.159.241.242
-- name: cfg-074
-  type: vmess
-  server: 203.30.188.190
-  port: 443
-  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  ws-opts:
-    path: /A2DJOPFT
-    headers:
-      Host: 203.30.188.190
-- name: cfg-075
-  type: ss
-  server: 185.164.175.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: cfg-076
-  type: trojan
-  server: 158.247.199.106
-  port: 443
-  password: eeb6823c-b926-4ea2-866a-5542edd26e59
-  udp: true
-  sni: hhcm.hhxaf.cc.cd
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 158.247.199.106
-- name: cfg-077
-  type: vmess
-  server: 38.91.100.16
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  udp: true
-  servername: xmfhlpy.com
-- name: cfg-078
-  type: ss
-  server: 13.38.76.129
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: cfg-079
-  type: vless
-  server: 103.112.70.144
-  port: 34812
-  uuid: 77fe9ae4-4f51-407e-bfe5-26ea32988f98
-  tls: true
-  network: grpc
-  udp: true
-  servername: cz2.jetstoreapp.ru
-  reality-opts:
-    public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
-    short-id: 8643513c64b7f35e
-  grpc-opts:
-    grpc-service-name: 7acacc2cc9d3
-- name: cfg-080
-  type: vless
-  server: 158.173.199.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  network: tcp
-  udp: true
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: cfg-081
-  type: vless
-  server: 46.105.222.153
-  port: 8443
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  network: tcp
-  udp: true
-  servername: adfstat.yandex.ru
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: cfg-082
-  type: vless
-  server: 188.114.97.6
-  port: 2086
-  uuid: 47fcef29-ab4e-4aa6-932b-d95a18f28a4e
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: zb1zi.s3nx.dyz.hh.vavava.kdns.fr
-- name: cfg-083
-  type: ss
-  server: 38.121.43.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: cfg-084
-  type: vless
-  server: 104.26.0.7
-  port: 443
-  uuid: d171491a-9995-46ce-8719-f64463ca3a45
-  tls: true
-  network: ws
-  udp: true
-  servername: sertraline.adaspoloandco.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /download.php
-    headers:
-      Host: sertraline.adaspoloandco.com
-- name: cfg-085
-  type: vmess
-  server: 188.114.99.10
-  port: 443
-  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  ws-opts:
-    path: /5QNROSRV
-    headers:
-      Host: oplg1.zhujicn2.com
-  servername: oplg1.zhujicn2.com
-- name: cfg-086
-  type: vless
-  server: 191.217.215.228
-  port: 2096
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  tls: true
-  network: ws
-  udp: true
-  servername: st3b6e5.rumedia-cdn.com
-  ws-opts:
-    path: /cdn/v3/live
-    headers:
-      Host: st3b6e5.rumedia-cdn.com
-- name: cfg-087
-  type: vless
-  server: 172.67.156.27
-  port: 2053
-  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
-  tls: true
-  network: ws
-  udp: true
-  servername: baipiao1.curly-train.pages.dev
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: baipiao1.curly-train.pages.dev
-- name: cfg-088
-  type: ss
-  server: 67.220.71.124
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: cfg-089
-  type: vmess
-  server: 104.16.89.44
-  port: 443
-  uuid: 9a18cbb1-81d2-4720-9f09-46ea276b6ddb
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  ws-opts:
-    path: /huhublog
-    headers:
-      Host: 104.16.89.44
-- name: cfg-090
-  type: vless
-  server: leviko-tj8457.shopingggg.ir
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  network: tcp
-  udp: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: cfg-091
-  type: vless
-  server: 207.210.125.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  network: tcp
-  udp: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: cfg-092
-  type: ss
-  server: 79.176.255.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: cfg-093
-  type: vmess
-  server: 185.242.5.218
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  udp: true
-  servername: xmfhlpy.com
-- name: cfg-094
-  type: vless
-  server: ipfaast3.kingmna.com
-  port: 443
-  uuid: 3921ead0-84a9-4ea6-8e1c-e15510bd67e5
-  tls: true
-  network: xhttp
-  udp: true
-  servername: office.net
-  client-fingerprint: chrome
-- name: cfg-095
-  type: vmess
-  server: 203.30.190.191
-  port: 443
-  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  ws-opts:
-    path: /5QNROSRV
-    headers:
-      Host: 203.30.190.191
-  servername: oplg1.zhujicn2.com
-- name: cfg-096
-  type: vless
-  server: 62.210.91.2
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  tls: true
-  network: tcp
-  udp: true
-  servername: fuck.rkn
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: ''
-- name: cfg-097
-  type: vless
-  server: ao7ntq71fb04.dop72.com
-  port: 8080
-  uuid: 4eb6facf-58d3-4fd9-8fe7-e98f24e47c55
-  tls: false
-  network: tcp
-  udp: true
-- name: cfg-098
+- name: cfg-031
   type: vless
   server: 83.243.86.209
   port: 8443
@@ -1095,16 +349,29 @@ proxies:
   reality-opts:
     public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
     short-id: 3cbc3d737fb9c4af
-- name: cfg-099
+- name: cfg-032
+  type: vless
+  server: zeus-2.yaghoote-sabz.ir
+  port: 5506
+  uuid: 596604ed-d207-4fa6-be66-3a5100c69fb1
+  tls: true
+  network: tcp
+  udp: true
+  servername: www.hetzner.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: lQbgwNDYw6Zbjdim0JtXUarzb-3GSjDvtX6FJYZD9Qo
+    short-id: 65e2b88e9a71f2e9
+- name: cfg-033
   type: ss
-  server: 178.94.237.9
+  server: 149.40.57.133
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: cfg-100
+- name: cfg-034
   type: vmess
-  server: 158.247.233.85
+  server: 217.217.212.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1113,6 +380,773 @@ proxies:
   network: tcp
   udp: true
   servername: xmfhlpy.com
+- name: cfg-035
+  type: vmess
+  server: 203.30.189.190
+  port: 443
+  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  ws-opts:
+    path: /5QNROSRV
+    headers:
+      Host: oplg1.zhujicn2.com
+- name: cfg-036
+  type: vmess
+  server: 151.247.78.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  udp: true
+  servername: xmfhlpy.com
+- name: cfg-037
+  type: vless
+  server: 178.83.209.106
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  network: tcp
+  udp: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: cfg-038
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: cfg-039
+  type: vless
+  server: 185.155.55.2
+  port: 8443
+  uuid: 5c09e56b-f97f-4360-8f01-eb4d39202095
+  tls: true
+  network: tcp
+  udp: true
+  servername: ee-nf.reddotcorp.org
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: ApMfbcEyBOve6DxXoBNVu3bCCzQ7XCEYB4ummsDtTBE
+    short-id: 661766b2bcef440a
+- name: cfg-040
+  type: vless
+  server: 199.232.78.159
+  port: 443
+  uuid: e0454af2-6fe9-4983-a55d-05e1da202602
+  tls: true
+  network: ws
+  udp: true
+  servername: ssl.fastly.com
+  ws-opts:
+    path: /
+    headers:
+      Host: lsjaoijji.global.ssl.fastly.neT
+- name: cfg-041
+  type: vless
+  server: sub.hamyar-danesh.ir
+  port: 8080
+  uuid: 2e2db95b-659e-4b7a-8eaf-eb03c5397545
+  tls: true
+  network: tcp
+  udp: true
+  servername: play.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: KoA__PZSZSMRzYfIcxF49P6_h3iOwHrOWUC-rFuBF0M
+    short-id: '44'
+- name: cfg-042
+  type: vless
+  server: 51.158.206.19
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  tls: true
+  network: tcp
+  udp: true
+  servername: fuck.rkn
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: cfg-043
+  type: vmess
+  server: cg1c07.waimaojd.com
+  port: 443
+  uuid: be8e3136-b874-4085-bd23-ec3699300490
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  ws-opts:
+    path: /api/v1/graphql
+    headers:
+      Host: cg1c07.waimaojd.com
+  servername: cg1c07.waimaojd.com
+- name: cfg-044
+  type: vless
+  server: 217.216.242.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  network: tcp
+  udp: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: cfg-045
+  type: vless
+  server: 196.240.4.31
+  port: 443
+  uuid: 08a64dd6-44ed-4b95-ab1f-bce3618b7730
+  tls: true
+  network: xhttp
+  udp: true
+  servername: 08a64dd6.ferrin.uk
+  client-fingerprint: chrome
+- name: cfg-046
+  type: ss
+  server: 82.38.31.219
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: cfg-047
+  type: vless
+  server: 87.120.106.235
+  port: 443
+  uuid: 79044830-103f-4cfd-8520-b45a96ef488a
+  tls: true
+  network: tcp
+  udp: true
+  servername: www.samsung.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    short-id: ''
+- name: cfg-048
+  type: ss
+  server: 185.176.204.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: cfg-049
+  type: vless
+  server: 51.158.206.26
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  tls: true
+  network: tcp
+  udp: true
+  servername: fuck.rkn
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: cfg-050
+  type: vmess
+  server: 157.254.251.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  udp: true
+  servername: xmfhlpy.com
+- name: cfg-051
+  type: vless
+  server: sos.zompen.ir
+  port: 2087
+  uuid: 3c100886-f0c3-49da-9b0d-626201511d35
+  tls: true
+  network: xhttp
+  udp: true
+  servername: sos.zompen.ir
+  client-fingerprint: chrome
+- name: cfg-052
+  type: ss
+  server: 8.211.131.30
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: cfg-053
+  type: vless
+  server: 192.220.15.222
+  port: 8443
+  uuid: ad192c6d-c5ee-4a21-a6bf-85218caa4ef9
+  tls: true
+  network: xhttp
+  udp: true
+  servername: www.amd.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: lfOSEE80tv3mvi9fSBcj-oLKDJm2lmdj1PIMLvKwxRc
+    short-id: '69'
+- name: cfg-054
+  type: vless
+  server: 13.37.156.214
+  port: 22223
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+  tls: false
+  network: tcp
+  udp: true
+- name: cfg-055
+  type: vmess
+  server: www.shopify.com
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: www.shopify.com
+- name: cfg-056
+  type: vless
+  server: gm.omgcloud.ru
+  port: 443
+  uuid: b8cd379e-a275-4893-b6ee-4d45f8d36b9d
+  tls: true
+  network: tcp
+  udp: true
+  servername: gm.omgcloud.ru
+  reality-opts:
+    public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
+    short-id: ''
+- name: cfg-057
+  type: vless
+  server: 51.158.206.26
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  tls: true
+  network: tcp
+  udp: true
+  servername: fuck.rkn
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: cfg-058
+  type: vless
+  server: 84.75.64.151
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  network: tcp
+  udp: true
+  servername: c3c488t.de27.hopnode.icu
+  reality-opts:
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+- name: cfg-059
+  type: vmess
+  server: cloudflare.182682.xyz
+  port: 443
+  uuid: 7bc6a98a-b741-40bc-ba58-8dec2a196339
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  ws-opts:
+    path: /7bc6a98a-b741-40bc-ba58-8dec2a196339-vm?ed=2048
+    headers:
+      Host: wv-bs-portrait-glad.trycloudflare.com
+- name: cfg-060
+  type: vmess
+  server: 162.159.153.13
+  port: 443
+  uuid: d2727ecc-87bd-4bd0-b321-eb037b5d4cca
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  ws-opts:
+    path: /meizhiyuan/tr1?ed=2048
+    headers:
+      Host: 162.159.153.13
+- name: cfg-061
+  type: vless
+  server: 51.158.206.34
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  tls: true
+  network: tcp
+  udp: true
+  servername: fuck.rkn
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: cfg-062
+  type: vless
+  server: 95.177.109.35
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  network: tcp
+  udp: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: cfg-063
+  type: vmess
+  server: 68.67.199.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  udp: true
+  servername: xmfhlpy.com
+- name: cfg-064
+  type: vless
+  server: 212.80.221.206
+  port: 3939
+  uuid: df194ac5-ecd9-4847-a6bf-6bf29a5fcf1f
+  tls: true
+  network: tcp
+  udp: true
+  servername: ai.android
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
+    short-id: d9a2600fdecd7be2
+- name: cfg-065
+  type: ss
+  server: 79.127.184.118
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: cfg-066
+  type: vless
+  server: 199.232.78.159
+  port: 443
+  uuid: d6a909a7-d8d7-44e3-8c81-a0e1ddae231b
+  tls: true
+  network: ws
+  udp: true
+  servername: ssl.fastly.com
+  ws-opts:
+    path: /
+    headers:
+      Host: SvnTeamChannel.global.ssl.fastly.net
+- name: cfg-067
+  type: vless
+  server: 185.125.50.21
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  tls: true
+  network: ws
+  udp: true
+  servername: st3b6e5.rumedia-cdn.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /cdn/v3/live
+    headers:
+      Host: 185.125.50.21
+- name: cfg-068
+  type: vless
+  server: 185.113.10.135
+  port: 443
+  uuid: 427a9f06-9dfa-44e7-962e-30619ca8feae
+  tls: true
+  network: tcp
+  udp: true
+  servername: youtubekids.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: HPNJqCfsKAcp4uaZaAXmV6OGcPTWZkhm6vWxHFVXiB4
+    short-id: '58'
+- name: cfg-069
+  type: vmess
+  server: 87.86.208.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  udp: true
+  servername: xmfhlpy.com
+- name: cfg-070
+  type: vmess
+  server: 87.82.61.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  udp: true
+  servername: xmfhlpy.com
+- name: cfg-071
+  type: vless
+  server: 15.224.67.176
+  port: 22224
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+  tls: false
+  network: tcp
+  udp: true
+- name: cfg-072
+  type: vless
+  server: 80.173.69.130
+  port: 8443
+  uuid: 62deeb41-1e34-49e7-9b95-a06f31adce47
+  tls: true
+  network: tcp
+  udp: true
+  servername: www.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1SCVqx_7s9OAUBQwBXNpLkHsUuCz88hbdYdXdVIp5GE
+    short-id: a294e6ef57920b32
+- name: cfg-073
+  type: vless
+  server: isiai-1-1-----1------1----1-1--2-3-2------2------2.kafsh-topakin.ir
+  port: 443
+  uuid: 1df60b27-cf63-4f5b-b948-c48889dfb7e8
+  tls: true
+  network: grpc
+  udp: true
+  servername: www.techradar.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 9RpvfemALWZu1ezPXBZyqY9Waqv0lgRtXd0APFyUmn8
+    short-id: 5d90dd
+  grpc-opts:
+    grpc-service-name: V2ray_confiig
+- name: cfg-074
+  type: vless
+  server: afshin.daltoonserver.ir
+  port: 330
+  uuid: 23eb2e2b-2714-4a8b-be28-1eae5806eb31
+  tls: true
+  network: tcp
+  udp: true
+  servername: updates.cdn-apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: x8U_rnyU2FP0EmB7YJ7tbpJOT5JF1f0L6pPUbTnFljg
+    short-id: f4a7307502937fdc
+- name: cfg-075
+  type: vless
+  server: 188.114.97.6
+  port: 443
+  uuid: 86c0996e-817e-409f-a732-ff9ef94917bd
+  tls: true
+  network: xhttp
+  udp: true
+  servername: s3.bamans.uk
+  client-fingerprint: chrome
+- name: cfg-076
+  type: vless
+  server: 212.80.221.206
+  port: 3939
+  uuid: df194ac5-ecd9-4847-a6bf-6bf29a5fcf1f
+  tls: true
+  network: tcp
+  udp: true
+  servername: ai.android
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
+    short-id: d9a2600fdecd7be2
+- name: cfg-077
+  type: vmess
+  server: 157.254.251.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  udp: true
+  servername: xmfhlpy.com
+- name: cfg-078
+  type: ss
+  server: 38.22.17.94
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: cfg-079
+  type: vless
+  server: 109.104.152.88
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  network: tcp
+  udp: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: cfg-080
+  type: vless
+  server: 151.247.44.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  network: tcp
+  udp: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: cfg-081
+  type: vless
+  server: 45.144.53.235
+  port: 443
+  uuid: 3a308c69-233d-4f01-95cb-e9a3e394ee5f
+  tls: true
+  network: tcp
+  udp: true
+  servername: gmb.khinikadze.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE
+    short-id: ''
+- name: cfg-082
+  type: ss
+  server: 95.155.131.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: cfg-083
+  type: vmess
+  server: 172.64.90.210
+  port: 2095
+  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  udp: true
+  ws-opts:
+    path: /hgcefomn
+    headers:
+      Host: 172.64.90.210
+- name: cfg-084
+  type: vless
+  server: 47.251.108.158
+  port: 443
+  uuid: 975fc322-6e38-434b-a53c-d39fed49b9a9
+  tls: true
+  network: tcp
+  udp: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs
+    short-id: 896f52ba2cfca903
+- name: cfg-085
+  type: vless
+  server: 13.141.37.75
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  tls: true
+  network: grpc
+  udp: true
+  servername: 9d8461g.nl18.h1clayd.click
+  reality-opts:
+    public-key: XlAgXmtfWd-q1ONGwuDdA4x7J3g_jHgqqPE1nK5f6D4
+    short-id: 12fc100d0217c44e
+  grpc-opts:
+    grpc-service-name: 7dbc047fd74c
+- name: cfg-086
+  type: vless
+  server: 104.27.46.35
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  network: ws
+  udp: true
+  servername: jp3.yohototo.top
+  client-fingerprint: firefox
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: cfg-087
+  type: vless
+  server: 155.94.135.176
+  port: 443
+  uuid: 08c66d85-3958-48f7-9292-b09585e21774
+  tls: true
+  network: tcp
+  udp: true
+  servername: www.blokker.nl
+  reality-opts:
+    public-key: tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4
+    short-id: 99b8d353e73e0b27
+- name: cfg-088
+  type: vmess
+  server: 190.93.244.4
+  port: 443
+  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: lg10.cfcdn1.xyz
+- name: cfg-089
+  type: ss
+  server: 172.111.36.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: cfg-090
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+- name: cfg-091
+  type: vmess
+  server: 62.41.37.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  udp: true
+  servername: xmfhlpy.com
+- name: cfg-092
+  type: vless
+  server: ipfast.kingmna.com
+  port: 443
+  uuid: 0b7f8d97-44ed-403b-a8f6-39f49a6160ed
+  tls: true
+  network: ws
+  udp: true
+  servername: cdn.akamai.steamstatic.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: netherji.global.ssl.fastly.net.
+- name: cfg-093
+  type: vmess
+  server: 57.129.24.130
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  ws-opts:
+    path: linkvws
+    headers:
+      Host: serkat.org
+- name: cfg-094
+  type: ss
+  server: 169.150.221.193
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: cfg-095
+  type: vless
+  server: sos.zompen.ir
+  port: 2087
+  uuid: 3c100886-f0c3-49da-9b0d-626201511d35
+  tls: true
+  network: xhttp
+  udp: true
+  servername: sos.zompen.ir
+  client-fingerprint: chrome
+- name: cfg-096
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: cfg-097
+  type: vless
+  server: 43.163.97.118
+  port: 8443
+  uuid: e64815c8-fb92-47aa-874c-fe34fa750ae7
+  tls: true
+  network: tcp
+  udp: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc
+    short-id: 0123456789abcdef
+- name: cfg-098
+  type: trojan
+  server: ipfast.kingmna.com
+  port: 443
+  password: 6-FrR5YsfjfyNp6AIFZgcQ
+  udp: true
+  sni: cdn.akamai.steamstatic.com
+  network: ws
+  ws-opts:
+    path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
+    headers:
+      Host: copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.
+- name: cfg-099
+  type: vless
+  server: afshin.daltoonserver.ir
+  port: 330
+  uuid: 23eb2e2b-2714-4a8b-be28-1eae5806eb31
+  tls: true
+  network: tcp
+  udp: true
+  servername: updates.cdn-apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: x8U_rnyU2FP0EmB7YJ7tbpJOT5JF1f0L6pPUbTnFljg
+    short-id: f4a7307502937fdc
+- name: cfg-100
+  type: vless
+  server: 144.31.172.189
+  port: 2053
+  uuid: 7f63117a-68e3-4b99-b027-b22d8dc06324
+  tls: true
+  network: tcp
+  udp: true
+  servername: max.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: hT_ZPTzdPkeJtPJydFDiU8eJzoZR1whDs58lfm5o2Ak
+    short-id: ee4da0fb730a7652
 proxy-groups:
 - name: PROXY
   type: select
