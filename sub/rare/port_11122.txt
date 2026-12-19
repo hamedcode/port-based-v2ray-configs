@@ -1,0 +1,1 @@
+vless://4dd22b2b-84e9-4678-8ffe-172e03bd9caf@irsil11.wannexo.ir:11122?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=irsil11.wannexo.ir#@V2rayNPVTConfig
