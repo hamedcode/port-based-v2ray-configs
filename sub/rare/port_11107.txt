@@ -1,2 +1,2 @@
-vless://374df395-eb09-4da3-a1be-98327a8fd885@fr.hyperlinkbt.com:11107?alpn=h3,h2,http/1.1&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=fr.hyperlinkbt.com&type=tcp#[210405]
 vless://374df395-eb09-4da3-a1be-98327a8fd885@fr.hyperlinkbt.com:11107?security=tls&alpn=h3,h2,http/1.1&encryption=none&insecure=0&headerType=&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=fr.hyperlinkbt.com#@monix_shop8 🇫🇷
+vless://374df395-eb09-4da3-a1be-98327a8fd885@fr.hyperlinkbt.com:11107?alpn=h3,h2,http/1.1&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=fr.hyperlinkbt.com&type=tcp#[210405]
