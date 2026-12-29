@@ -1,1 +1,2 @@
-vless://ba034b42-0ccb-4bbe-a89d-52c9e1460675@91.220.109.3:455?security=tls&sni=s4.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=android#GB 🇬🇧 | @Raydikalx | RU➜GB E0A07B
+vless://ba034b42-0ccb-4bbe-a89d-52c9e1460675@91.220.109.3:455?security=tls&sni=s4.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=firefox&encryption=none#GB 🇬🇧 | @Raydikalx | RU➜GB E0A07B
+vless://841c058b-4667-43ca-9b61-d6d8cb98b8f4@201.34.151.247:455?security=tls&sni=s1.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=qq#GB 🇬🇧 | @Raydikalx | RU➜GB 7AFD48

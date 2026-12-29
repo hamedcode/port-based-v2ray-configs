@@ -1,0 +1,2 @@
+vless://E236E279-7C1B-4A20-9AD6-DA0E067D0122@34.146.223.57:34038?encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=prem.pythoncdn.com&type=tcp#CA 🇨🇦 | @Raydikalx | 6F497D
+vless://E236E279-7C1B-4A20-9AD6-DA0E067D0491@prem-n1.go-cdn.dev:34038?type=raw&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=prem.pythoncdn.com#JP 🇯🇵 | @Raydikalx | 15C811
