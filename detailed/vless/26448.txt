@@ -1,2 +1,4 @@
-vless://fdb2094a-74d0-1514-66ae-d43426cc08e2@91.216.159.38:26448?type=raw&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=op.morafest.com#рҹҮ©рҹҮӘ10 | вҡЎTelegram = t.me/ex_proxies
+vless://fdb2094a-74d0-1514-66ae-d43426cc08e2@91.216.159.38:26448?alpn=http/1.1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=op.morafest.com&type=tcp#рҹҮ©рҹҮӘ04 | вҡЎTelegram = t.me/ex_proxies
 vless://fdb2094a-74d0-1514-66ae-d43426cc08e2@91.216.159.38:26448?type=raw&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=op.morafest.com#рҹҮ©рҹҮӘ12 | вҡЎTelegram = t.me/ex_proxies
+vless://fdb2094a-74d0-1514-66ae-d43426cc08e2@91.216.159.38:26448?type=raw&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=op.morafest.com#рҹҮ©рҹҮӘ10 | вҡЎTelegram = t.me/ex_proxies
+vless://fdb2094a-74d0-1514-66ae-d43426cc08e2@91.216.159.38:26448?alpn=http/1.1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=op.morafest.com&type=tcp#рҹҮ©рҹҮӘ03 | вҡЎTelegram = t.me/ex_proxies

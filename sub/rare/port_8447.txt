@@ -1,2 +1,3 @@
 vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@170.168.54.33:8447?security=reality&encryption=none&pbk=H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cooolbox.bg&sid=44087498a48b1bce#@proxy_online_net
 vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@170.168.54.33:8447?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw&security=reality&sid=44087498a48b1bce&sni=www.cooolbox.bg&type=tcp#@proxy_online_net
+vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@91.198.108.17:8447?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.cooolbox.bg&pbk=H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw&sid=44087498a48b1bce&fp=firefox#BG 🇧🇬 | @Raydikalx | BA3854
