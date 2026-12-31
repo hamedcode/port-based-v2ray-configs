@@ -1,2 +1,0 @@
-vless://ba034b42-0ccb-4bbe-a89d-52c9e1460675@91.220.109.3:455?security=tls&sni=s4.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=chrome#@proxy_online_net
-vless://ba034b42-0ccb-4bbe-a89d-52c9e1460675@91.220.109.3:455?encryption=none&type=grpc&security=tls&sni=s4.24buratino.ru&fp=chrome&alpn=h2&serviceName=buratino#@proxy_online_net
