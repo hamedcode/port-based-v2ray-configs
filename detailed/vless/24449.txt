@@ -1,2 +1,2 @@
-vless://eef84c38-b4e3-4d11-ad73-734f2c34a89e@185.126.66.96:24449?security=tls&sni=84-38-184-32.sslip.io&alpn=http%2F1.1&type=ws&host=84-38-184-32.sslip.io&path=%2Fregion-d2#DE 🇩🇪 | @Raydikalx | 710327
+vless://eef84c38-b4e3-4d11-ad73-734f2c34a89e@185.126.66.96:24449?alpn=http/1.1&host=84-38-184-32.sslip.io&path=/region-d2&security=tls&sni=84-38-184-32.sslip.io&type=ws#DE 🇩🇪 | @Raydikalx | 710327
 vless://eef84c38-b4e3-4d11-ad73-734f2c34a89e@185.126.66.96:24449?security=tls&sni=84-38-184-32.sslip.io&alpn=http%2F1.1&type=ws&host=84-38-184-32.sslip.io&path=%2Fregion-d2#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA
