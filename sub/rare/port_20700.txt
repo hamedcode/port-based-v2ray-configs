@@ -1,4 +1,3 @@
 vless://0f2c3daf-fc17-490e-a301-84c8301e776d@185.178.72.17:20700?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=httpupgrade&allowInsecure=0#@ConfigV2RayNG
-vless://0f2c3daf-fc17-490e-a301-84c8301e776d@185.178.72.17:20700?alpn=h2,http/1.1&encryption=none&fp=chrome&host=&path=/&security=tls&sni=&type=httpupgrade#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%B7
-vless://0f2c3daf-fc17-490e-a301-84c8301e776d@185.178.72.17:20700?alpn=h2,http/1.1&encryption=none&fp=chrome&host=&path=/&security=tls&sni=&type=httpupgrade#FR 🇫🇷 | @Raydikalx | E0F309
 vless://0f2c3daf-fc17-490e-a301-84c8301e776d@185.178.72.17:20700?alpn=h2,http/1.1&encryption=none&fp=chrome&host=&path=/&security=tls&sni=&type=httpupgrade#@V2ray_confiig
+vless://0f2c3daf-fc17-490e-a301-84c8301e776d@185.178.72.17:20700?alpn=h2,http/1.1&encryption=none&fp=chrome&host=&path=/&security=tls&sni=&type=httpupgrade#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%B7

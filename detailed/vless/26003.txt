@@ -1,2 +1,1 @@
-vless://86b7809e-f8ba-4d37-919a-b369e1db7fdb@Rc.zorfel.ir:26003?security=none&encryption=mlkem768x25519plus.native.0rtt.J2F6E2Pffh3FltzLC6ou2NouSwnBKrioXkE81gAeezo&headerType=none&type=tcp#@VPsave
 vless://86b7809e-f8ba-4d37-919a-b369e1db7fdb@88.99.190.68:26003?security=&encryption=mlkem768x25519plus.native.0rtt.J2F6E2Pffh3FltzLC6ou2NouSwnBKrioXkE81gAeezo&headerType=none&type=tcp#@ConfigV2RayNG
